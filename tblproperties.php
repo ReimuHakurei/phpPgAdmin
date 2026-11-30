@@ -205,7 +205,7 @@
 		if (ini_get('file_uploads')) {
 			// Don't show upload option if max size of uploads is zero
 			$max_size = $misc->inisizeToBytes(ini_get('upload_max_filesize'));
-			if (is_double($max_size) && $max_size > 0) {
+			if (is_float($max_size) && $max_size > 0) {
 				echo "<form action=\"dataimport.php\" method=\"post\" enctype=\"multipart/form-data\">\n";
 				echo "<table>\n";
 				echo "\t<tr>\n\t\t<th class=\"data left required\">{$lang['strformat']}</th>\n";

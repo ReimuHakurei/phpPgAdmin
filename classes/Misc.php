@@ -259,7 +259,7 @@
 
 			// Clip the value if the 'clip' parameter is true.
 			if (isset($params['clip']) && $params['clip'] === true) {
-				$maxlen = isset($params['cliplen']) && is_integer($params['cliplen']) ? $params['cliplen'] : $conf['max_chars'];
+				$maxlen = isset($params['cliplen']) && is_int($params['cliplen']) ? $params['cliplen'] : $conf['max_chars'];
 				$ellipsis = isset($params['ellipsis']) ? $params['ellipsis'] : $lang['strellipsis'];
 				if (mb_strlen($str, 'UTF-8') > $maxlen + mb_strlen($ellipsis)) {
 					$full_str = $ellipsis . mb_substr($str, $maxlen-1, $maxlen*8, 'UTF-8');
