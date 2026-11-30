@@ -1,6 +1,22 @@
 phpPgAdmin History
 ------------------
 
+Version 7.14.9-mod
+--------------
+Released: November 29th, 2026
+
+Bugs:
+* Fixed various long-broken functions and warnings throughout the codebase
+
+Features:
+* Support for IDENTITY columns
+* Added support for PHP 8.6
+
+Updates:
+* Bumped ADOdb to v5.22.12
+* Minor code cleanup throughout the project
+
+
 Version 7.14.8-mod
 --------------
 Released: August 12th, 2026

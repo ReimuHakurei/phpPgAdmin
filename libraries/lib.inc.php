@@ -16,7 +16,7 @@
 	$appName = 'phpPgAdmin';
 
 	// Application version
-	$appVersion = '7.14.8-mod';
+	$appVersion = '7.14.9-mod';
 
 	// PostgreSQL and PHP minimum version
 	global $postgresqlMinVer;
